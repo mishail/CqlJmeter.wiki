@@ -1,1 +1,1 @@
-Welcome to the CqlJmeter wiki!
+![Demo](http://i.imgur.com/IADScrs.png)
