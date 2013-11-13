@@ -1,1 +1,0 @@
-![Demo](http://i.imgur.com/IADScrs.png)
