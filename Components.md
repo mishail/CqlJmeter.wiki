@@ -1,10 +1,10 @@
 C* Cluster
 -----------
-[Cluster](http://i.imgur.com/phI40zL.png)
+![Cluster](http://i.imgur.com/phI40zL.png)
 
 
 CQL Request
 ------------
-[Select](http://i.imgur.com/eICr9Go.png)
+![Select](http://i.imgur.com/eICr9Go.png)
 Batch CQL Request
 -----------------
