@@ -10,3 +10,4 @@ There are two sample test plans in the release package. They structures are pret
 
 ## Results
 
+![Alt text](http://monosnap.com/image/4C934rlmD5T9WPGsQdGrfKIfH.png)
